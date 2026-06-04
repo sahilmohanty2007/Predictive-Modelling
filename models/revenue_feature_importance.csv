@@ -1,0 +1,27 @@
+Feature,Importance
+CoursePrice,13267.815297053228
+PastCourseRevenue,10010.747609786584
+CourseCategory_Business,1774.2038844861058
+CourseCategory_Digital Marketing,1703.3935514436423
+CourseCategory_Artificial Intelligence,1360.1429043183273
+CourseCategory_Data Science,1075.896761598814
+CourseCategory_Web Development,777.1686492300116
+CourseCategory_Project Management,773.826137476614
+CourseCategory_Marketing,756.1785450707375
+RevenuePerEnrollment,639.5918911734966
+CourseLevel_Intermediate,610.8700555833262
+PastEnrollmentCount,607.1578217324386
+CourseLevel_Beginner,534.5174390396285
+CourseType_Paid,348.7344050269489
+CourseType_Free,348.7344050268889
+CourseCategory_Cybersecurity,312.95338086372203
+CourseCategory_Finance,308.74160903654183
+CourseCategory_Machine Learning,251.39914285402344
+YearsOfExperience,202.9184045304126
+TeacherRating,202.91840453040862
+CourseRating,174.77237483538178
+ExpertiseMatch,157.7050638618396
+CourseCategory_Design,93.61820780401558
+CourseLevel_Advanced,76.35261654372583
+CourseDuration,43.336814978541746
+CourseCategory_Programming,12.044097453162712

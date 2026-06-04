@@ -1,0 +1,27 @@
+Feature,Importance
+PastEnrollmentCount,5.183219656059191
+CourseCategory_Data Science,4.076621070381319
+YearsOfExperience,1.2957283796227854
+CourseRating,0.7619945829016124
+TeacherRating,2.9605947323337506e-16
+CourseDuration,0.0
+ExpertiseMatch,0.0
+PastCourseRevenue,0.0
+RevenuePerEnrollment,0.0
+CoursePrice,0.0
+CourseCategory_Artificial Intelligence,0.0
+CourseCategory_Business,0.0
+CourseCategory_Cybersecurity,0.0
+CourseCategory_Design,0.0
+CourseCategory_Digital Marketing,0.0
+CourseCategory_Finance,0.0
+CourseCategory_Machine Learning,0.0
+CourseCategory_Marketing,0.0
+CourseCategory_Programming,0.0
+CourseCategory_Project Management,0.0
+CourseCategory_Web Development,0.0
+CourseType_Free,0.0
+CourseType_Paid,0.0
+CourseLevel_Advanced,0.0
+CourseLevel_Beginner,0.0
+CourseLevel_Intermediate,0.0
